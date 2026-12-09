@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-navy: #1F3A5F;
+    --color-navy-dark: #162B46;
+    --color-saffron: #E08A1E;
+    --color-saffron-hover: #C97715;
+    --color-page-bg: #F6F5F1;
+    --color-border: #E2E0D9;
+  }
+
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background-color: var(--color-page-bg);
+    color: #222222;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Merriweather', serif;
+  }
+}
+
+/* Custom utility classes */
+.btn-primary {
+  background-color: #1F3A5F;
+  color: #FFFFFF;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.15s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-primary:hover {
+  background-color: #162B46;
+}
+
+.btn-accent {
+  background-color: #E08A1E;
+  color: #FFFFFF;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.15s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-accent:hover {
+  background-color: #C97715;
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: #1F3A5F;
+  border: 1px solid #E2E0D9;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.15s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-secondary:hover {
+  background-color: #F6F5F1;
+}
+
+.card-clean {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E0D9;
+  border-radius: 6px;
+}
+
+.table-clean th {
+  border-bottom: 1px solid #E2E0D9;
+  padding: 0.75rem 1rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555555;
+  background-color: #FAFAF8;
+  text-align: left;
+}
+
+.table-clean td {
+  border-bottom: 1px solid #EAE8E2;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  color: #222222;
+}
+
+.table-clean tr:hover td {
+  background-color: #FBFBFA;
+}
